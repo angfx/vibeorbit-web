@@ -1,0 +1,5 @@
+<svg width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1920" fill="#F8F9F9"/>
+  <circle cx="540" cy="960" r="300" fill="#5DADE2"/>
+  <text x="540" y="980" font-size="60" font-family="Arial" fill="#F1C40F" text-anchor="middle">VIBEORBIT.ID</text>
+</svg>
