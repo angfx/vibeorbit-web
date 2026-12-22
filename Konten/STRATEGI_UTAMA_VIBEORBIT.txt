@@ -1,0 +1,18 @@
+# RENCANA KONTEN VIRAL VIBEORBIT - NICHES & STRATEGY
+
+## Fokus Utama
+Membuat konten edukasi *problem-solving* bergaya animasi 2D Vector minimalist yang estetik dan konsisten untuk @vibeorbit.id di TikTok.
+
+## Standar & Formula Visual (Wajib)
+- **Karakter**: Pria, 25 tahun, rambut hitam pendek, mengenakan kemeja biru muda (*light blue shirt*).
+- **Style**: 2D Flat Vector Illustration, *clean lines*, *solid colors*, *professional atmosphere*.
+- **Palet Warna**: 
+  - Primary: #5DADE2 (Light Blue)
+  - Accent: #F1C40F (Gold)
+  - Background: #F8F9F9 (Soft Gray)
+- **Pacing**: Cepat (5-10 detik per scene, total durasi video 15-30 detik).
+
+## Topik Antrian Produksi:
+1. **VibeOrbit_01_AI_Productivity**: Otomasi tugas rutin dengan workflow AI.
+2. **VibeOrbit_DeepDive_AI**: Sistem *prompt* dan struktur input-output profesional.
+3. **VibeOrbit_03_Smart_Trading_Workflow**: Manajemen risiko dan struktur market SMC/SND dalam bentuk visual edukasi sederhana.

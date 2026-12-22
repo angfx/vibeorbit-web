@@ -1,0 +1,19 @@
+# JOB_DESK:
+- Strategist: Identifikasi tren "Curiosity Detours" & "Life Hacks Praktis". Fokus pada otomasi & produktivitas.
+- Ahli Prompt AI: Fokus pada style 2D Vector Flat Design, high contrast, clean lines.
+- Editor Profesional: Pacing <20s, hook <3s, CTA jelas.
+- Analis: Fokus metrik retention & save-rate.
+
+# STRATEGI_EKSEKUSI:
+1. KONSEP JELAS: Masalah: "Cara cepat belajar skill baru di 2026".
+2. REFERENSI: Tren "Edutainment Cepat" & "AI Tools Berguna".
+3. PROMPT DETAIL: 2D Flat Illustration, Pria 25th, light blue shirt.
+4. TOOLS: Happy Wan / Omni Flash.
+
+# PANDUAN_EKSEKUSI_LENGKAP:
+- Visual Prompt: 2D flat vector illustration, minimalist style, solid colors, high-quality vector art, clean lines, professional atmosphere. Subject: 25-year-old male, short black hair, wearing a clean light-blue button-down shirt. Palette: #5DADE2 (Primary Blue), #F1C40F (Accent Gold), #F8F9F9 (Soft Gray background). --ar 9:16 --v 6.0
+|-------|--------------|---------|--------|
+| 1 | Pria 25th, blue shirt, pusing depan PC. | "Belajar skill baru berbulan-bulan?" | 3s |
+| 2 | Ikon AI & Shortcut keyboard muncul. | "Pake 3 tools AI ini, kelar dalam 1 jam!" | 3s |
+| 3 | Animasi vector proses cepat. | "Workflow cerdas, bukan kerja keras." | 5s |
+| 4 | Pria kasih jempol, teks "Save buat dicoba". | "Follow @vibeorbit.id buat tips lainnya." | 2s |

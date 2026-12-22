@@ -1,0 +1,26 @@
+# KETENTUAN WAJIB TIM SHADOW OFFICE
+1. KONSEP JELAS: Briefing tertulis yang presisi sebelum pengerjaan.
+2. REFERENSI LENGKAP: Database aset/style guide terdokumentasi (2D Flat Illustration, blue shirt, pria 25th).
+3. PROMPT DETAIL: Iterasi prompt teknis untuk akurasi visual tinggi.
+4. TOOLS TEPAT: Pemilihan model/tools berdasarkan kebutuhan (High Tier vs Mid Tier).
+
+# JOB_DESK:
+- Strategist: Mengelola riset mendalam, menyusun narasi yang edukatif, berbobot, dan mudah dipahami (deep dive).
+- Ahli Prompt AI: Menyusun prompt visual yang kaya detail untuk setiap scene animasi.
+- Editor Profesional: Menggabungkan narasi panjang menjadi format TikTok yang tetap dinamis namun informatif.
+- Analis (QC): Memastikan durasi video tetap efektif meski topik yang dibahas mendalam.
+
+# PANDUAN_EKSEKUSI_LENGKAP (Tema: Deep Dive AI Workflow):
+- Visual Prompt: 2D flat vector illustration, minimalist style, solid colors, high-quality vector art, clean lines, professional atmosphere. Subject: 25-year-old male, short black hair, wearing a clean light-blue button-down shirt. Palette: #5DADE2 (Primary Blue), #F1C40F (Accent Gold), #F8F9F9 (Soft Gray background). --ar 9:16 --v 6.0
+|-------|------------------------|-------------------------|--------|
+| 1 | "Banyak orang gagal pakai AI bukan karena tool-nya, tapi karena workflow-nya yang berantakan. Ini cara membangun sistem otomatisasi yang profesional." | Karakter pria 25th, blue shirt, menatap dashboard sistem yang rapi, gaya flat vector. | 10s |
+| 2 | "Pertama, tentukan input data. AI bekerja berdasarkan kualitas input. Jangan masukkan instruksi samar, berikan konteks spesifik, peran, dan format output yang diinginkan." | Animasi ikon database masuk ke filter AI, menghasilkan output yang terstruktur. | 15s |
+| 3 | "Kedua, integrasikan ke tools yang tepat. Gabungkan LLM untuk ide, tool visual untuk aset, dan tool otomasi untuk eksekusi. Jangan kerjakan satu per satu secara manual." | Ikon-ikon aplikasi terhubung satu sama lain dengan garis-garis emas yang rapi. | 15s |
+| 4 | "Ketiga, iterasi. AI bukan sekali jadi. Review hasilnya, berikan feedback, dan minta perbaikan. Workflow yang berulang ini adalah rahasia profesional." | Karakter sedang melakukan penyesuaian pada layar tablet dengan ikon "refresh". | 12s |
+| 5 | "Simpan video ini jika Anda serius ingin menguasai workflow AI profesional. Follow @vibeorbit.id untuk update teknik lanjutan." | Karakter tersenyum percaya diri, teks besar "SAVE UNTUK DIPRAKTEKKAN". | 8s |
+
+# STRATEGI_EKSEKUSI:
+- Tujuan: Memberikan nilai edukasi tinggi (High Value Content) untuk audiens yang ingin profesional.
+- Strategi: Menggunakan teknik 'Deep Dive' dalam format singkat. Penonton akan melakukan 'SAVE' karena kontennya sangat teknis dan berguna.
+- Style: 2D Flat Illustration, profesional, clean.
+- Palet: #5DADE2, #F1C40F, #F8F9F9.

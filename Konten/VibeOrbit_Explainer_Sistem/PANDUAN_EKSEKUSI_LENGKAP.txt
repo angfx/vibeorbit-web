@@ -1,0 +1,19 @@
+# KETENTUAN WAJIB TIM SHADOW OFFICE
+1. KONSEP JELAS: Briefing tertulis yang presisi sebelum pengerjaan.
+2. REFERENSI LENGKAP: Database aset/style guide terdokumentasi (2D Flat Illustration, blue shirt, pria 25th).
+3. PROMPT DETAIL: Iterasi prompt teknis untuk akurasi visual tinggi.
+4. TOOLS TEPAT: Pemilihan model/tools berdasarkan kebutuhan (High Tier vs Mid Tier).
+
+# STRATEGI KONTEN EXPLAINER VIRAL (TikTok / Reels)
+- Format: "Kenapa 99% orang gagal [Topik] padahal kuncinya cuma 1 hal sederhana"
+- Durasi: 25 - 30 detik (Pacing cepat, tidak membosankan).
+- Gaya Visual: 2D Flat Vector Illustration (Konsisten: Pria 25th, light blue shirt).
+
+# PANDUAN_EKSEKUSI_LENGKAP (Judul: Kenapa Kebanyakan Orang Susah Konsisten)
+| Scene | Narasi / VO & Teks Kinetik | Prompt Visual (Konsisten) | Durasi |
+|-------|---------------------------|----------------------------|--------|
+| 1 (Hook) | "Kenapa kebanyakan orang gagal konsisten bikin konten atau kerjaan? Jawabannya bukan karena malas." | 2D flat vector illustration, minimalist style, solid colors, clean lines. Subject: 25-year-old male, short black hair, light-blue shirt. Setting: Pria menatap layar laptop dengan ekspresi berpikir keras. Palette: #5DADE2, #F1C40F, #F8F9F9. | 5s |
+| 2 (Problem) | "Tapi karena mereka mengandalkan motivasi, bukan sistem. Motivasi itu habis dalam 3 hari, sistem bertahan selamanya." | 2D flat vector illustration, minimalist style, solid colors, clean lines. Subject: 25-year-old male, short black hair, light-blue shirt. Setting: Grafik motivasi turun drastis di sebelah karakter. Palette: #5DADE2, #F1C40F, #F8F9F9. | 6s |
+| 3 (Solution) | "Inilah cara membuat sistem otomatis: Bagi tugas jadi bagian kecil, gunakan template, dan biarkan AI yang handle sisanya." | 2D flat vector illustration, minimalist style, solid colors, clean lines. Subject: 25-year-old male, short black hair, light-blue shirt. Setting: Pria menyusun balok sistem alur kerja yang rapi. Palette: #5DADE2, #F1C40F, #F8F9F9. | 8s |
+| 4 (Impact) | "Hasilnya? Pekerjaan selesai 3x lebih cepat, tanpa burnout, dan kualitas tetap konsisten setiap hari." | 2D flat vector illustration, minimalist style, solid colors, clean lines. Subject: 25-year-old male, short black hair, light-blue shirt. Setting: Pria bersandar santai dengan ikon centang hijau besar di layar. Palette: #5DADE2, #F1C40F, #F8F9F9. | 6s |
+| 5 (CTA) | "Mau tahu cara bangun sistemnya dari nol? Simpan video ini dan follow @vibeorbit.id." | 2D flat vector illustration, minimalist style, solid colors, clean lines. Subject: 25-year-old male, short black hair, light-blue shirt. Setting: Pria tersenyum ramah menunjuk teks "SAVE" di layar. Palette: #5DADE2, #F1C40F, #F8F9F9. | 5s |
