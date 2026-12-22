@@ -1,3 +1,5 @@
+# VibeOrbit Content Module
+
 # KETENTUAN WAJIB TIM SHADOW OFFICE
 1. KONSEP JELAS: Briefing tertulis yang presisi sebelum pengerjaan.
 2. REFERENSI LENGKAP: Database aset/style guide terdokumentasi (2D Flat Illustration, blue shirt, pria 25th).

@@ -1,3 +1,5 @@
+# VibeOrbit Content Module
+
 # LOG PRODUKSI TIM SHADOW OFFICE
 - [DONE] Strategist: Riset tren selesai. Topik disetujui (Post-Event Processing).
 - [DONE] Copywriter: Naskah 5 scene selesai disusun dengan hook emosional.
