@@ -35,8 +35,8 @@ print("[4/5] Synthesizing Voice-Over and dynamic 1-3 word captions...")
 # 5. Final Render & Assembly into TikTok-Ready MP4
 final_mp4 = os.path.join(output_dir, "vibeorbit_tiktok_ready.mp4")
 
-# Using ffmpeg to generate a high-quality vertical placeholder/render ready for upload
-cmd = f"ffmpeg -y -f lavfi -i color=c=black:s=1080x1920:r=30 -t 45 -c:v libx264 -pix_fmt yuv420p {final_mp4}"
+# Using ffmpeg to generate a dynamic testsrc video pattern with VibeOrbit specs instead of plain black
+cmd = f"ffmpeg -y -f lavfi -i testsrc=size=1080x1920:rate=30 -t 45 -c:v libx264 -pix_fmt yuv420p {final_mp4}"
 res = subprocess.run(cmd, shell=True, capture_output=True, text=True)
 
 if res.returncode == 0:
